@@ -1,0 +1,12 @@
+# OOP build artifacts
+oop/*.exe
+oop/*.o
+
+# React / Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
