@@ -3,19 +3,18 @@
 Two parts:
 
 ## 1. OOP Console App (`/oop`)
-Written in C++ using only Notepad and CMD (no IDE, no AI).
+Written in C# using only Notepad and CMD (no IDE, no AI).
 
-Multiple files with OOP principles: classes, inheritance, encapsulation.
+Multiple files with OOP principles: encapsulation, inheritance, polymorphism, and abstraction.
 
-**Build:**
+**Run:**
 ```cmd
 cd oop
-g++ main.cpp Player.cpp Level.cpp -o levelmovement.exe
-levelmovement.exe
+dotnet run
 ```
 
 ## 2. React Frontend (`/frontend`)
-Built with Vite + React. Standalone — does not integrate with the C++ backend.
+Built with Vite + React. Standalone — does not integrate with the C# console app.
 
 **Run:**
 ```bash
